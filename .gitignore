@@ -1,0 +1,6 @@
+# Ignorar imagen grande que no debe subirse al repositorio remoto
+# (GitHub tiene límite de 100 MB por archivo)
+*/*.xz
+
+# Ignorar la carpeta de documentación generada por Sphinx
+docs/
